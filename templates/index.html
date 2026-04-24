@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Model Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f8f8f8; }
+        h1 { color: #333; }
+        form { background: #fff; padding: 20px; border-radius: 10px; width: 400px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input { width: 100%; padding: 6px; margin-top: 4px; }
+        button { margin-top: 15px; padding: 10px; background: #007bff; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .result { margin-top: 20px; font-size: 18px; color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Model Prediction</h1>
+    <form method="post">
+        <label>campaign_trim</label>
+        <input type="number" step="any" name="campaign_trim" required>
+
+
+        <label>emp_var_rate_trim</label>
+        <input type="number" step="any" name="emp_var_rate_trim" required>
+
+        <label>cons_price_idx_trim</label>
+        <input type="number" step="any" name="cons_price_idx_trim" required>
+
+        <label>cons_conf_idx_trim</label>
+        <input type="number" step="any" name="cons_conf_idx_trim" required>
+
+        <label>euribor3m_trim</label>
+        <input type="number" step="any" name="euribor3m_trim" required>
+
+        <label>nr_employed_trim</label>
+        <input type="number" step="any" name="nr_employed_trim" required>
+
+        <label>job_blue-collar</label>
+        <input type="number" name="job_blue-collar" required>
+
+        <label>job_entrepreneur</label>
+        <input type="number" name="job_entrepreneur" required>
+
+        <label>job_housemaid</label>
+        <input type="number" name="job_housemaid" required>
+
+        <label>job_management</label>
+        <input type="number" name="job_management" required>
+
+        <label>job_retired</label>
+        <input type="number" name="job_retired" required>
+
+        <label>job_self-employed</label>
+        <input type="number" step="any" name="job_self-employed" required>
+
+        <label>job_services</label>
+        <input type="number" step="any" name="job_services" required>
+
+        <label>job_student</label>
+        <input type="number" step="any" name="job_student" required>
+
+         <label>job_technician</label>
+         <input type="number" step="any" name="job_technician" required>
+
+         <label>job_unemployed</label>
+         <input type="number" step="any" name="job_unemployed" required>
+
+         <label>job_unknown</label>
+         <input type="number" step="any" name="job_unknown" required>
+
+         <label>marital_married</label>
+         <input type="number" step="any" name="marital_married" required>
+
+         <label>marital_single</label>
+         <input type="number" step="any" name="marital_single" required>
+
+         <label>marital_unknown</label>
+         <input type="number" step="any" name="marital_unknown" required>
+
+         <label>default_unknown</label>
+         <input type="number" step="any" name="default_unknown" required>
+
+         <label>default_yes</label>
+         <input type="number" step="any" name="default_yes" required>
+
+         <label>housing_unknown</label>
+         <input type="number" step="any" name="housing_unknown" required>
+
+         <label>housing_yes</label>
+         <input type="number" step="any" name="housing_yes" required>
+
+         <label>loan_unknown</label>
+         <input type="number" step="any" name="loan_unknown" required>
+
+         <label>loan_yes</label>
+         <input type="number" step="any" name="loan_yes" required>
+
+         <label>contact_telephone</label>
+         <input type="number" step="any" name="contact_telephone" required>
+
+         <label>poutcome_nonexistent</label>
+         <input type="number" step="any" name="poutcome_nonexistent" required>
+
+         <label>poutcome_success</label>
+         <input type="number" step="any" name="poutcome_success" required>
+
+         <label>education_od</label>
+         <input type="number" step="any" name="education_od" required>
+
+         <label>month_od</label>
+         <input type="number" step="any" name="month_od" required>
+
+         <label>day_of_week_od</label>
+         <input type="number" step="any" name="day_of_week_od" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction is not none %}
+        <div class="result">Prediction: {{ prediction }}</div>
+    {% endif %}
+</body>
+</html>

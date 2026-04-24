@@ -1,0 +1,144 @@
+2026-04-23 14:27:53,583 - INFO - Total data_size: (41188, 21)
+2026-04-23 14:27:53,630 - INFO - Total null values age               0
+job               0
+marital           0
+education         0
+default           0
+housing           0
+loan              0
+contact           0
+month             0
+day_of_week       0
+campaign          0
+pdays             0
+previous          0
+poutcome          0
+emp_var_rate      0
+cons_price_idx    0
+cons_conf_idx     0
+euribor3m         0
+nr_employed       0
+y                 0
+dtype: int64
+2026-04-23 14:27:53,662 - INFO - Error in Line no 33 due to Cannot convert non-finite values (NA or inf) to integer.Replace or remove non-finite values or cast to an integer typethat supports these values (e.g. 'Int64')
+2026-04-23 14:27:53,669 - INFO - Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str') : (32950, 9)
+2026-04-23 14:27:53,670 - INFO - Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str') : (8238, 9)
+2026-04-23 14:27:53,670 - INFO - Index(['job', 'marital', 'education', 'default', 'housing', 'loan', 'contact',
+       'month', 'day_of_week', 'poutcome'],
+      dtype='str') : (32950, 10)
+2026-04-23 14:27:53,670 - INFO - Index(['job', 'marital', 'education', 'default', 'housing', 'loan', 'contact',
+       'month', 'day_of_week', 'poutcome'],
+      dtype='str') : (8238, 10)
+2026-04-23 14:27:53,670 - INFO - Before train column name: Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str')
+2026-04-23 14:27:53,670 - INFO - Before test column name: Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str')
+2026-04-23 14:27:54,761 - INFO - After train column name: Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:54,761 - INFO - After test column name: Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:55,020 - INFO - =========================================================================
+2026-04-23 14:27:55,020 - INFO - Final training data : (32950, 32)
+2026-04-23 14:27:55,021 - INFO - Index(['campaign_trim', 'emp_var_rate_trim', 'cons_price_idx_trim',
+       'cons_conf_idx_trim', 'euribor3m_trim', 'nr_employed_trim',
+       'job_blue-collar', 'job_entrepreneur', 'job_housemaid',
+       'job_management', 'job_retired', 'job_self-employed', 'job_services',
+       'job_student', 'job_technician', 'job_unemployed', 'job_unknown',
+       'marital_married', 'marital_single', 'marital_unknown',
+       'default_unknown', 'default_yes', 'housing_unknown', 'housing_yes',
+       'loan_unknown', 'loan_yes', 'contact_telephone', 'poutcome_nonexistent',
+       'poutcome_success', 'education_od', 'month_od', 'day_of_week_od'],
+      dtype='str')
+2026-04-23 14:27:55,024 - INFO - campaign_trim               0
+emp_var_rate_trim           0
+cons_price_idx_trim         0
+cons_conf_idx_trim          0
+euribor3m_trim              0
+nr_employed_trim            0
+job_blue-collar         24712
+job_entrepreneur        24712
+job_housemaid           24712
+job_management          24712
+job_retired             24712
+job_self-employed       24712
+job_services            24712
+job_student             24712
+job_technician          24712
+job_unemployed          24712
+job_unknown             24712
+marital_married         24712
+marital_single          24712
+marital_unknown         24712
+default_unknown         24712
+default_yes             24712
+housing_unknown         24712
+housing_yes             24712
+loan_unknown            24712
+loan_yes                24712
+contact_telephone       24712
+poutcome_nonexistent    24712
+poutcome_success        24712
+education_od                0
+month_od                    0
+day_of_week_od              0
+dtype: int64
+2026-04-23 14:27:55,024 - INFO - Final testing data : (8238, 32)
+2026-04-23 14:27:55,025 - INFO - Index(['campaign_trim', 'emp_var_rate_trim', 'cons_price_idx_trim',
+       'cons_conf_idx_trim', 'euribor3m_trim', 'nr_employed_trim',
+       'job_blue-collar', 'job_entrepreneur', 'job_housemaid',
+       'job_management', 'job_retired', 'job_self-employed', 'job_services',
+       'job_student', 'job_technician', 'job_unemployed', 'job_unknown',
+       'marital_married', 'marital_single', 'marital_unknown',
+       'default_unknown', 'default_yes', 'housing_unknown', 'housing_yes',
+       'loan_unknown', 'loan_yes', 'contact_telephone', 'poutcome_nonexistent',
+       'poutcome_success', 'education_od', 'month_od', 'day_of_week_od'],
+      dtype='str')
+2026-04-23 14:27:55,027 - INFO - campaign_trim           0
+emp_var_rate_trim       0
+cons_price_idx_trim     0
+cons_conf_idx_trim      0
+euribor3m_trim          0
+nr_employed_trim        0
+job_blue-collar         0
+job_entrepreneur        0
+job_housemaid           0
+job_management          0
+job_retired             0
+job_self-employed       0
+job_services            0
+job_student             0
+job_technician          0
+job_unemployed          0
+job_unknown             0
+marital_married         0
+marital_single          0
+marital_unknown         0
+default_unknown         0
+default_yes             0
+housing_unknown         0
+housing_yes             0
+loan_unknown            0
+loan_yes                0
+contact_telephone       0
+poutcome_nonexistent    0
+poutcome_success        0
+education_od            0
+month_od                0
+day_of_week_od          0
+dtype: int64
+2026-04-23 14:27:55,030 - INFO - Number of rows for Good Customer 1 : 3697
+2026-04-23 14:27:55,033 - INFO - Number of rows for Bad Customer 0 : 29253
+2026-04-23 14:27:55,033 - INFO - Training data size : (32950, 32)
+2026-04-23 14:27:57,808 - INFO - Number of rows for Good Customer 1 : 29253
+2026-04-23 14:27:57,813 - INFO - Number of rows for Bad Customer 0 : 29253
+2026-04-23 14:27:57,813 - INFO - Training data size : (58506, 32)

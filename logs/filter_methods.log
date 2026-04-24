@@ -1,0 +1,25 @@
+2026-04-23 14:27:54,761 - INFO - Before Train columns: (32950, 9) 
+ : Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str') 
+: (32950,) 
+2026-04-23 14:27:54,762 - INFO - Before Test columns: (8238, 9) 
+ : Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str') 
+ : (8238,)
+2026-04-23 14:27:54,778 - INFO - Number of Good Columns : 7) : Index(['age_trim', 'campaign_trim', 'emp_var_rate_trim', 'cons_price_idx_trim',
+       'cons_conf_idx_trim', 'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:54,778 - INFO - Number of Bad Columns : 2 : Index(['pdays_trim', 'previous_trim'], dtype='str') 
+2026-04-23 14:27:54,780 - INFO - After Train columns: (32950, 7) 
+ : Index(['age_trim', 'campaign_trim', 'emp_var_rate_trim', 'cons_price_idx_trim',
+       'cons_conf_idx_trim', 'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:54,780 - INFO - After Test columns: (8238, 7) 
+ : Index(['age_trim', 'campaign_trim', 'emp_var_rate_trim', 'cons_price_idx_trim',
+       'cons_conf_idx_trim', 'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:54,781 - INFO - ================Hypothesis Testing=======================

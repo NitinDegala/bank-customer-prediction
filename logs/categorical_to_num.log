@@ -1,0 +1,44 @@
+2026-04-23 14:27:54,807 - INFO - Before x_train_cat column : (32950, 10) : 
+ : Index(['job', 'marital', 'education', 'default', 'housing', 'loan', 'contact',
+       'month', 'day_of_week', 'poutcome'],
+      dtype='str')
+2026-04-23 14:27:54,807 - INFO - Before x_test_cat column : (8238, 10) : 
+ : Index(['job', 'marital', 'education', 'default', 'housing', 'loan', 'contact',
+       'month', 'day_of_week', 'poutcome'],
+      dtype='str')
+2026-04-23 14:27:54,986 - INFO - After Nominal x_train_cat column : (32950, 26) : 
+ : Index(['education', 'month', 'day_of_week', 'job_blue-collar',
+       'job_entrepreneur', 'job_housemaid', 'job_management', 'job_retired',
+       'job_self-employed', 'job_services', 'job_student', 'job_technician',
+       'job_unemployed', 'job_unknown', 'marital_married', 'marital_single',
+       'marital_unknown', 'default_unknown', 'default_yes', 'housing_unknown',
+       'housing_yes', 'loan_unknown', 'loan_yes', 'contact_telephone',
+       'poutcome_nonexistent', 'poutcome_success'],
+      dtype='str')
+2026-04-23 14:27:54,987 - INFO - After Nominal x_test_cat column : (8238, 26) : 
+ : Index(['education', 'month', 'day_of_week', 'job_blue-collar',
+       'job_entrepreneur', 'job_housemaid', 'job_management', 'job_retired',
+       'job_self-employed', 'job_services', 'job_student', 'job_technician',
+       'job_unemployed', 'job_unknown', 'marital_married', 'marital_single',
+       'marital_unknown', 'default_unknown', 'default_yes', 'housing_unknown',
+       'housing_yes', 'loan_unknown', 'loan_yes', 'contact_telephone',
+       'poutcome_nonexistent', 'poutcome_success'],
+      dtype='str')
+2026-04-23 14:27:55,019 - INFO - After Odinal x_train_cat column : (32950, 26) : 
+ : Index(['job_blue-collar', 'job_entrepreneur', 'job_housemaid',
+       'job_management', 'job_retired', 'job_self-employed', 'job_services',
+       'job_student', 'job_technician', 'job_unemployed', 'job_unknown',
+       'marital_married', 'marital_single', 'marital_unknown',
+       'default_unknown', 'default_yes', 'housing_unknown', 'housing_yes',
+       'loan_unknown', 'loan_yes', 'contact_telephone', 'poutcome_nonexistent',
+       'poutcome_success', 'education_od', 'month_od', 'day_of_week_od'],
+      dtype='str')
+2026-04-23 14:27:55,019 - INFO - After Odinal x_test_cat column : (8238, 26) : 
+ : Index(['job_blue-collar', 'job_entrepreneur', 'job_housemaid',
+       'job_management', 'job_retired', 'job_self-employed', 'job_services',
+       'job_student', 'job_technician', 'job_unemployed', 'job_unknown',
+       'marital_married', 'marital_single', 'marital_unknown',
+       'default_unknown', 'default_yes', 'housing_unknown', 'housing_yes',
+       'loan_unknown', 'loan_yes', 'contact_telephone', 'poutcome_nonexistent',
+       'poutcome_success', 'education_od', 'month_od', 'day_of_week_od'],
+      dtype='str')

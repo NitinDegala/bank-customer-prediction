@@ -1,0 +1,14 @@
+2026-04-23 14:27:53,671 - INFO - Before train column name: Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str')
+2026-04-23 14:27:53,671 - INFO - Before test column name: Index(['age', 'campaign', 'pdays', 'previous', 'emp_var_rate',
+       'cons_price_idx', 'cons_conf_idx', 'euribor3m', 'nr_employed'],
+      dtype='str')
+2026-04-23 14:27:54,760 - INFO - After train column name: Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
+2026-04-23 14:27:54,760 - INFO - After test column name: Index(['age_trim', 'campaign_trim', 'pdays_trim', 'previous_trim',
+       'emp_var_rate_trim', 'cons_price_idx_trim', 'cons_conf_idx_trim',
+       'euribor3m_trim', 'nr_employed_trim'],
+      dtype='str')
